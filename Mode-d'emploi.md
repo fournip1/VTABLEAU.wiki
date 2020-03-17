@@ -6,10 +6,12 @@ It allows me to follow this workflow:
 * I annotate the document with my graphical tab
 * I modify the Latex document, re upload it without loosing my annotations
 * Before erasing the board, I export it as a png document (for web publishing for instance) or as a pdf document
+
 # How does it work?
 _exportdocpdf_ exports the document you are working on as a pdf file, placed in the _directory_ folder. When you run the procedure it pops-up a window that allows you to modify the prefix of the file, which is by default _tableau__. A timestamp is automatically added as a suffix. The path of the directory is permanently stored in the _directory_ variable. You should modify it so that is fits to your current environment.
 _chargerdoctravail_ automatically upload the pdf document you are working on. The path of the pdf is permanently stored in the _filename_ variable. Therefore, you should modify this variable to fit your needs.
 _sauverdoctravail.py_ exports the document you are working on as a png file. Once again, please modify the _filename_ variable according to your need.
+
 # How to set this up?
 1. The files ending with .py should be placed in your personal plug-ins folder located in your Gimp directory.
 2. In theses scripts, you should modify the "filename" and "directory" variables in order to fit to your local environment (please see the above paragraph)
